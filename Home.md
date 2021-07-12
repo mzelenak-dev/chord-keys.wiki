@@ -1,0 +1,3 @@
+Intention is to play around with some CI/CD git resources, as well as get some more modern experience with ES6 React and some modern build processes.
+
+3-12-2021: Simply a set of blocks that can be clicked on, by chord name, and it's diatonic set of naturally occurring keys will be listed out. I'd like to have it also provide the tablature for the notes. This is just something I've always thought would be nice to have when messing around with some guitar chords, so I figured just build it.
